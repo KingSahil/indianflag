@@ -1,0 +1,12 @@
+{
+  "include": ["indianflag.py"],
+  "typeCheckingMode": "standard",
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": [
+        ".venv\\Lib\\site-packages"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+# ==========================================
+# Media / Rendered Outputs (Manim)
+# ==========================================
+media/
+*.mp4
+*.gif
+*.png
+*.svg
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.ogg
+*.aux
+*.dvi
+
+# ==========================================
+# Virtual Environments & Dependencies
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python Caches & Build Artifacts
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# ==========================================
+# Linters, Type Checking & Test Caches
+# ==========================================
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# ==========================================
+# IDE & Editor Settings
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*~
+*.swp
+*.swo
+
+# ==========================================
+# Operating System & Logs
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.log

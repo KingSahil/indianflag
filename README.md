@@ -82,7 +82,3 @@ indianflag/
 ```
 
 ---
-
-## 👤 Author
-
-- **ProSahil** ([sahilgupta2150@gmail.com](mailto:sahilgupta2150@gmail.com))
